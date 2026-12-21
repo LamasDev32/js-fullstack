@@ -15,3 +15,10 @@ const estudante = true; // Boolean (Valor lógico - verdadeiro ou falso)
 const hobbies = ["Futebol", "Leitura", "Música"]; // Array (Lista de valores)
 const endereco = { rua: "Rua A", numero: 123, cidade: "São Paulo" }; // Object (Objeto com propriedades)
 
+console.log("Nome:", nome);
+console.log("Idade:", idade);
+console.log("Altura:", altura);
+console.log("Estudante:", estudante);
+console.log("Hobbies:", hobbies);
+console.log("Endereço:", endereco);
+
