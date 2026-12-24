@@ -1,7 +1,14 @@
-function saudacao(nome, mensagem) {
-    nome = prompt('Digite seu nome: ');
-    mensagem = alert(`Seja bem-vindo ${nome}`);
+/* function saudacao() {
+    let nome = prompt('Digite seu nome: ');
+    let mensagem = `Seja bem-vindo ${nome}`;
+    alert(mensagem);
     return mensagem;
 }
 
-saudacao();
+saudacao(); */
+
+const soma = (a, b) => {
+    return a + b;
+}
+
+console.log(soma(5, 10));
