@@ -6,3 +6,4 @@ console.log(alunos);
 
 console.log(typeof(alunos));
 
+console.log(alunos instanceof Array)
